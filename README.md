@@ -47,18 +47,6 @@ Shows
 
 ---
 
-## Dashboard Images
-
-### Executive Dashboard
-
-![Executive Dashboard](images/ExecutiveDashboard.png)
-
-### Marketing Dashboard
-
-![Marketing Dashboard](images/MarketingDashboard.png)
-
----
-
 ## Project Files
 
 - Black Friday Analysis.pbix
